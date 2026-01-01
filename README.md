@@ -1,20 +1,24 @@
-# 🚀 LinkedIn Lead Outreach AI
+# 🤖 LinkedIn AI Outreach Agent
 
-An AI-powered Streamlit application that helps automate LinkedIn lead outreach by generating personalized messages and optionally sending emails using Gmail.
+An autonomous AI agent designed to analyze lead data, generate personalized LinkedIn outreach messages, and optionally send emails — all through an interactive Streamlit interface.
 
----
-
-## 🔥 Features
-- Upload leads via CSV
-- Filter leads by industry, country, and job title
-- Generate personalized outreach messages using OpenAI
-- Export generated messages to CSV
-- Optional Gmail email sending (App Password supported)
-- Simple Streamlit web interface
+This AI agent simulates a real-world sales outreach assistant by understanding lead context and producing human-like professional communication.
 
 ---
 
-## 📂 CSV Format (Required Columns)
-```csv
-name,title,company,industry,country,email,mobile
-John Doe,Marketing Manager,ABC Corp,Marketing,USA,john@email.com,123456789
+## 🧠 What This AI Agent Does
+- Acts as an AI-powered outreach assistant
+- Reads and understands lead profiles from CSV data
+- Filters leads based on industry, location, and role
+- Generates context-aware, personalized outreach messages
+- Saves AI-generated messages for further review
+- Can send emails automatically using Gmail SMTP
+
+---
+
+## 🧩 Agent Capabilities
+- Context understanding (role, company, industry)
+- Natural language generation
+- Rule-based lead filtering
+- Human-like professional tone
+- Semi-autono
